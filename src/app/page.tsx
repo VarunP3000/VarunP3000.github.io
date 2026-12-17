@@ -30,7 +30,9 @@ const experiences = [
       "Developed experimental datasets and implemented ordinary kriging baselines to compare spatial interpolation against ConvCNP and latent-grid transformer architectures.",
       "Evaluated model performance under station sparsity and Western-to-Eastern European transfer, demonstrating a reduction in temperature reconstruction RMSE from 2.21°C to 1.16°C with the latent-grid transformer under the reported evaluation setting.",
     ],
-    links: [],
+    links: [
+      { label: "NeurIPS workshop paper", href: "https://neurips.cc/virtual/2026/loc/sydney/174598" },
+    ],
     metric: { big: "1.16°C", label: "Temperature reconstruction RMSE" },
     accent: "lime",
     placeholderLabel: "European climate reconstruction visualization",
@@ -49,6 +51,7 @@ const experiences = [
       "Built scalable NLP and data-processing workflows for 15M+ text samples, combining distributed GPU inference, ensemble modeling, and statistical analysis to evaluate model performance, efficiency, and label behavior.",
     ],
     links: [
+      { label: "Read publication", href: "https://www.sciencedirect.com/science/article/pii/S1877050926041360" },
       { label: "Research repository", href: "https://github.com/VarunP3000/NFS-REU-Data-Analytics-2026" },
       { label: "2026 REU program", href: "https://www.marshall.edu/reu/2026-gallery/" },
     ],
@@ -86,7 +89,10 @@ const experiences = [
       "Iterated structured FOR / AGAINST / NEUTRAL prompts to improve stance consistency and enable confidence scoring.",
       "Built a full-stack CSV ingestion application supporting 10K+ tokens per run.",
     ],
-    links: [{ label: "Confidence scoring project", href: "https://github.com/VarunP3000/ConfidenceScoringProject" }],
+    links: [
+      { label: "Confidence scoring project", href: "https://github.com/VarunP3000/ConfidenceScoringProject" },
+      { label: "Video demo", href: "https://youtu.be/UUelmRiUYls" },
+    ],
     metric: { big: "1K+", label: "API calls / day" },
     accent: "blue",
   },
@@ -132,7 +138,8 @@ export default function Home() {
           <p className="intro">I study machine learning and data science at the University of Washington, with a focus on NLP, model evaluation, and useful research tools.</p>
           <div className="hero-actions">
             <a className="primary-link" href="#experience">View my experience</a>
-            <a className="text-link" href="varunpanu30@gmail.com">Get in touch <Arrow /></a>
+            <a className="text-link" href="https://scholar.google.com/citations?user=j3csNjUAAAAJ&hl=en" target="_blank" rel="noreferrer">Google Scholar <Arrow /></a>
+            <a className="text-link" href="mailto:varunpanu30@gmail.com">Get in touch <Arrow /></a>
           </div>
         </div>
         <div className="hero-photo">
