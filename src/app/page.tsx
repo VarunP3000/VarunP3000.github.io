@@ -109,7 +109,9 @@ const experiences = [
       "Instructed project-based courses across Python, VEX robotics, and Unreal Engine.",
       "Made runtime errors less intimidating by teaching systematic debugging habits.",
     ],
-    links: [{ label: "Visit iCode Sammamish", href: "https://icodeschool.com/sammamish/" }],
+    links: [
+      { label: "Visit iCode Sammamish", href: "https://icodeschool.com/sammamish/" },
+    ],
     metric: { big: "4", label: "technical platforms" },
     accent: "pink",
     placeholderLabel: "iCode Sammamish photo",
@@ -124,7 +126,9 @@ export default function Home() {
   return (
     <main>
       <nav className="nav" aria-label="Primary navigation">
-        <a className="wordmark" href="#top">VARUN<span>.</span></a>
+        <a className="wordmark" href="#top">
+          VARUN<span>.</span>
+        </a>
         <div className="nav-links">
           <a href="#experience">Experience</a>
           <a href="#contact">Contact</a>
@@ -134,14 +138,48 @@ export default function Home() {
       <header className="hero" id="top">
         <div className="hero-copy">
           <p className="eyebrow">RESEARCHER · ENGINEER · EDUCATOR</p>
-          <h1>Hi, I’m<br /><em>Varun.</em></h1>
-          <p className="intro">I study machine learning and data science at the University of Washington, with a focus on NLP, model evaluation, and useful research tools.</p>
+          <h1>
+            Hi, I’m<br />
+            <em>Varun.</em>
+          </h1>
+          <p className="intro">
+            I study machine learning and data science at the University of
+            Washington, with a focus on NLP, model evaluation, and useful
+            research tools.
+          </p>
+
           <div className="hero-actions">
-            <a className="primary-link" href="#experience">View my experience</a>
-            <a className="text-link" href="https://scholar.google.com/citations?user=j3csNjUAAAAJ&hl=en" target="_blank" rel="noreferrer">Google Scholar <Arrow /></a>
-            <a className="text-link" href="mailto:varunpanu30@gmail.com">Get in touch <Arrow /></a>
+            <a className="primary-link" href="#experience">
+              View my experience
+            </a>
+
+            <a
+              className="text-link"
+              href="/Varun_Panuganti_Resume.pdf"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Resume <Arrow />
+            </a>
+
+            <a
+              className="text-link"
+              href="https://scholar.google.com/citations?user=j3csNjUAAAAJ&hl=en"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Google Scholar <Arrow />
+            </a>
+
+            <a
+              className="text-link"
+              href="mailto:varunpanu30@gmail.com"
+            >
+              Get in touch <Arrow />
+            </a>
           </div>
         </div>
+
         <div className="hero-photo">
           <img
             src="/headshot.jpg"
@@ -158,10 +196,15 @@ export default function Home() {
         </div>
 
         {experiences.map((item) => (
-          <article className={`case ${item.accent}`} id={item.id} key={item.id}>
+          <article
+            className={`case ${item.accent}`}
+            id={item.id}
+            key={item.id}
+          >
             <div className="case-index">
               <p>{item.years}</p>
             </div>
+
             <div className="case-main">
               <p className="kicker">{item.kicker}</p>
               <h3>{item.role}</h3>
@@ -215,14 +258,38 @@ export default function Home() {
 
               <div className="case-content">
                 <ul>
-                  {item.facts.map((fact) => <li key={fact}>{fact}</li>)}
+                  {item.facts.map((fact) => (
+                    <li key={fact}>{fact}</li>
+                  ))}
                 </ul>
-                <aside className="metric"><strong>{item.metric.big}</strong><span>{item.metric.label}</span></aside>
+
+                <aside className="metric">
+                  <strong>{item.metric.big}</strong>
+                  <span>{item.metric.label}</span>
+                </aside>
               </div>
 
               <div className="case-footer">
-                <div className="tags">{item.tools.map((tool) => <span key={tool}>{tool}</span>)}</div>
-                {item.links.length > 0 && <div className="project-links">{item.links.map((link) => <a href={link.href} target="_blank" rel="noreferrer" key={link.label}>{link.label} <Arrow /></a>)}</div>}
+                <div className="tags">
+                  {item.tools.map((tool) => (
+                    <span key={tool}>{tool}</span>
+                  ))}
+                </div>
+
+                {item.links.length > 0 && (
+                  <div className="project-links">
+                    {item.links.map((link) => (
+                      <a
+                        href={link.href}
+                        target="_blank"
+                        rel="noreferrer"
+                        key={link.label}
+                      >
+                        {link.label} <Arrow />
+                      </a>
+                    ))}
+                  </div>
+                )}
               </div>
             </div>
           </article>
